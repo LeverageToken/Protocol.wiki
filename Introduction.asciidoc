@@ -1,0 +1,12 @@
+# So, what is Leverage?
+
+
+
+image::https://miro.medium.com/fit/c/680/680/1*2cg07BBVnPSEYmBwSC_WYg.jpeg[Lev]
+
+Leverage is an innovative project on the Ethereum network that will offer the ability to trade a handful of different cryptocurrencies with up to 100x leverage straight from your Ethereum wallet. All trades that go through our protocol will utilize the Leverage token’s very own automated market maker built in our decentralized exchange (similar to Uniswap), and you will never be asked for personal information when making trades. The exchange does not have a central authority figure, and everything on our protocol will be hosted on IPFS, a decentralized content network.
+
+Put simply, we strive to be a financial institution governed by the community, with certain aspects being immutable and forever being at the hands of the users who use it. Hosted on IPFS and an unstoppable domain, the protocols in which Leverage is built on will remain incorruptible, immune from being hindered by the many outside sources who may wish to regulate such an ecosystem. There are no owners of the Leverage protocol, as a decentralized autonomous organization, any changes proposed to the ecosystem will be voted on and implemented in a democratic manner. 
+
+The protocols backing Leverage consist of transparent smart contracts and oracles, where we hope to provide ease of financial services without a middleman on a platform for perpetual swaps with margin, a decentralized exchange backed by its very own automated market maker, a place to trade commodities or stocks through a synthetic market, and a system that provides a peer-to-peer borrowing/lending network.
+
