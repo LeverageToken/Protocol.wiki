@@ -1,0 +1,13 @@
+### The Automated Market Maker
+
+image::https://miro.medium.com/max/700/1*uhCItDqwgTDLB6DCOVmxvQ.jpeg[Lev]
+
+A decentralized exchange similar to that of Uniswap will be built inside of the Leverage tokens ecosystem. This differs from the typical order book model seen on the NASDAQ, where buyers and sellers are constantly required to determine an ultimatum on the price of the selected asset. Instead of the standard order book model, the decentralized exchange within Leverage will run off a liquidity pool.
+
+Rather than requiring market makers, a liquidity pool will be introduced with a given asset at a price initially determined by the user. One must first provide liquidity of the asset with a proportional amount of $LEV, and the price of the token/synth will then be determined by traders themselves, free to trade and place a “bid” at any moment in time.
+
+The order book model is inconvenient and requires users to constantly “make the market”. We find this approach unnecessary, lacking the simplicity and ease of use for traders, therefore the exchange is based on a liquidity pool in which the market is automatically “made”.
+
+Unlike many centralized protocols, anyone can participate in the ecosystem. Users can start trading their favourite assets instantly without the need of any central authority or KYC (know your customer) procedures.
+
+-0.01% of all trades on the decentralized exchange will be used to buy back and burn $LEV tokens
