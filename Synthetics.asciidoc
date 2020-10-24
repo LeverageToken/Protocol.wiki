@@ -1,0 +1,11 @@
+### Synthetic Markets
+
+This is where things within the span of the Leverage ecosystem will get more complex. Synthetics markets range from almost any opportunity a user can think of, whether it be the ability to trade BTC, ETH, or DAI against various markets that are maintained by external price feeds on-chain. This process is described further in the whitepaper, and we are very excited to share the results details with you.
+
+Initially, a portion of the funds from the leverage liquidity pool will be provided for liquidity at a price determined by the on-chain oracles tracking the price feeds of the given asset, afterwards users who wish to provide liquidity to the market at the current market rate may do so.
+
+Through the leverage platform, users will be able to trade BTC/ETH/DAI against precious metals, stocks on the DOW Jones, binary options, or other cryptocurrency assets.
+
+image::https://miro.medium.com/max/700/1*ZfAEkhENeDks3_zYUE3d3w.jpeg[Lev]
+
+With such a platform, Leverage intends to provide an all-in-one trading system allowing for users to trade almost anything imaginable straight from their Ethereum wallet, without having to go through rigorous KYC procedures like many existing exchanges require.
