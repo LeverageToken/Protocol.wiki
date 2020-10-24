@@ -1,0 +1,23 @@
+### Tokenomics
+
+image::https://miro.medium.com/max/700/1*gghfB3-fKOjnpWpkQI8LLA.jpeg[Lev]
+
+
+As the native currency of the leverage ecosystem, holders of the token will be able to take advantage of the unique aspects of our protocol that it was specifically designed to compliment. $LEV is arguably the most important concept in the entirety of the project, as it will be used for governance, liquidity, and serve as the backbone for the automated market maker, which will eventually expand from perpetual swaps to synthetic markets.
+
+The fundamentals of the token work together to reward holders and participants of the ecosystem while maintaining inflation to levels where the price of the token will be virtually unaffected. This involves several deflationary mechanisms implemented to counteract inflation that is paid out to stakers, traders, farmers, team members, and the leverage liquidity pool. A total of 100 $LEV will be minted every week, distributed as follows:
+
+-40 $LEV distributed to the leverage liquidity pool (LLP)
+
+-10 $LEV distributed to farmers
+
+-20 $LEV distributed to stakers
+
+-20 $LEV distributed to wallets with the highest trading volume in the protocol
+
+-10 $LEV distributed to team members
+
+Any excess of funds that are gathered from the liquidity pool (through liquidations) will automatically be used to buy back $LEV from the market and burn it. Furthermore, a total of 0.01% of all trades through the automated market maker will be taken in the form of fees to burn $LEV.
+
+
+0.01% of all trades on the decentralized exchange will be used to buy back and burn $LEV tokens. Excess funds obtained by the leverage liquidity pool will automatically be used to buy back and burn $LEV tokens
