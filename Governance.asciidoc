@@ -1,0 +1,21 @@
+### The DAO
+
+image::https://miro.medium.com/max/219/1*ZaS7g3dQEW5ntkvTEoqHeA.png[Lev]
+
+As a decentralized autonomous organization, holders of the Leverage token have the ultimate voting power over the future development of the project. Ideally, proposals from the community will be introduced to adjust balances of the cold and hot pools inside the leverage liquidity pool, along with interest rates or various aspects of the token as they see fit. The decisions made here are implemented as soon as possible, and are in the best interest of all holders of the token, so it is crucial for the entire community to be involved.
+
+-$LEV is voting power within the DAO
+
+-A fee of 0.5 $LEV will be required to make a proposal
+
+-0.1 $LEV = 1 VOTE
+
+To incentivize participation and contribution within the DAO, a trust score managed by a smart contract will keep the reputation of users involved, attached to the Ethereum address of all users holding the leverage token. To have your vote counted on a proposal from the community, an individual must have a trust score greater than zero. This trust score will expire every ten days, requiring those who wish to have their vote counted to participate in the governance protocol once again. The expiry period helps to prevent inactive users from voting on the direction of the ecosystem. Here is how it works:
+
++1 for creating a winning proposal
+
++1 for winning voters
+
+-1 for creating a rejected proposal
+
+-1 for losing voters
