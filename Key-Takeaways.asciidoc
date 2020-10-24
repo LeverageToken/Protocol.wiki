@@ -1,0 +1,23 @@
+### Our Principles
+
+
+image::https://miro.medium.com/max/612/1*suV2xn08MCT3_5vChT3S9g.jpeg[Lev]
+
+Security is of the highest priority to the team, and with potentially millions of dollars in our ecosystem, we will do everything in our power to protect the funds of users.
+
+With our services fully audited, we believe the protocol that has been built inside of Leverage will offer the best of security for users and their funds.
+
+In the instance that the liquidity inside of the leverage liquidity pool suffers a loss of 10% as a result of winning traders, a concept called socialized profit correction will be activated. This means that a smart contract will universally limit profits obtained by traders on the protocol, socializing all trades and their winnings to an amount necessary to maintain liquidity within the leverage liquidity pool and protect liquidity providers.
+
+To get a better idea of this, we have created the following scenario: an informed trader makes a profit of $105,000 in a single day, while the leverage liquidity pool holds $1M worth of liquidity. Since the profit is greater than the 10% allowed drawback of the liquidity pool, a trader who profits $1050 will see their profits socialized on their balance ending in $1000 profit, with the excess of funds automatically being distributed back to the leverage liquidity pool.
+
+
+The concept of Leverage was drafted carefully with four key principles:
+
+**Simplicity** - With the platforms on Leverage, anyone can seamlessly trade assets in a variety of ways in a decentralized manner straight from their Ethereum wallet
+
+**Decentralization** - Without the risks of human error or bad actors in the system, individuals can trade assets as they wish through a financial institution owned by the community and free of any inconveniences that come along with centralization
+
+**Security**- The protocol is immutable and thoroughly audited, completely at the hands of the community
+
+**Utility**- As the foundation of trading, liquidity, and governance, the Leverage ecosystem maximizes the usage of the Leverage token
