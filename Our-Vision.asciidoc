@@ -1,0 +1,65 @@
+### The Vision
+
+image::https://miro.medium.com/max/210/1*mF02_5peqSl-wmdyID6cmw.png[Lev]
+
+
+Leverage hopes to provide an all-in-one trading platform for anyone to utilize to their advantage. We believe that everyone should have the tools necessary to transact or trade currency anonymously in all markets, and we feel that the products of Leverage will change the way cryptocurrency is traded forever.
+
+**Q4 2020**
+
+* Deploy the $LEV token
+
+* Conduct seed round
+
+* Initiate marketing
+
+* Conduct public sale
+
+* Launch staking and farming for $LEV
+
+* Deploy oracle contracts
+
+* Release prototype of margin trading platform
+
+* Recruit more skilled front-end developers
+
+**Q1 2021**
+
+* Release margin trading platform on test-net
+
+* Conduct audits
+
+* Launch leverage liquidity pool
+
+* Deploy the margin trading platform on main-net
+
+* Partnerships with exchanges/wallets/services
+
+* Release prototypes of decentralized exchange
+
+* Deploy decentralized exchange to test-net
+
+* Audit code of the decentralized exchange
+
+* Deploy decentralized exchange on main-net
+
+**Q2 2021**
+
+* Release synthetics platform prototype
+
+* Deploy synthetics market to test-net
+
+* Audit contracts of synthetics
+
+* Deploy synthetics market to main-net
+
+**Q3 2021**
+
+* Explore lending/borrowing services in decentralized finance
+
+* Expand ecosystem to attract more users
+
+* Host hackathons, and other events to further adoption
+
+* Integrations with leading DeFi services/tokens
+
