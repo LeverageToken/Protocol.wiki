@@ -1,0 +1,15 @@
+### Trading With Leverage
+
+image::https://miro.medium.com/max/700/1*OHyGbiBLzF8h1dqJqjCdSw.jpeg[Lev]
+
+A chart with various tools for indicators along with an easy to access system providing details on your current positions, liquidation price, and more will be present.
+
+Leverage will provide an interactable web interface for traders who wish to open a marginalized position on either Bitcoin or Ethereum. The supported options will gradually expand to include more tokens as the network grows, with holders of the Leverage token having the ability to vote on what they wish to add. The transactions will take place straight from your Ethereum wallet, only requiring an initial deposit of collateral needed to secure your position.
+
+All trades are made from your Ethereum wallet with state-changing functions including transfer, transferFrom, approve, increaseApproval, and decreaseApproval. To minimize gas fees, a majority of these functions will be available through signing the transaction which does not incur a gas fee.
+
+Those who wish to use the platform for perpetual swaps and trading synthetics with our decentralized exchange will also be required to hold a minimum of 10 $LEV tokens (subject to change).
+
+Eventually, the Leverage ecosystem will expand to support a variety of different concepts, including margin trading of different cryptocurrencies, trading of synthetic markets (i.e. stocks, precious metals, forex markets), and several lending/borrowing techniques for decentralized finance protocols.
+
+The smart contracts in our protocol are immutable and incorruptible, forever at the hands of anyone who wishes to use it.
