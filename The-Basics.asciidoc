@@ -1,0 +1,16 @@
+# How does it work?
+
+
+image::https://miro.medium.com/max/700/1*7S63aG9c0hIWDcwg98eotw.jpeg[Lev]
+
+At first, the platform will offer margin trading of solely Bitcoin and Ethereum, with the options gradually expanding to support trading of other cryptocurrencies to be voted on and approved by holders of the Leverage token in the future.
+
+For holders who wish to experiment with the protocol and its products, an option to provide liquidity in the leverage liquidity pool (LLP) will be available, where rewards are dependent on the liquidations of traders who utilize the protocol. In the event that a traders position suddenly becomes worth less than the initial collateral deposited, a smart contract will automatically close the position and distribute the funds to liquidity providers in the leverage liquidity pool.
+
+The leverage liquidity pool consists of a hot pool and a cold pool, where excess funds obtained by the trades will be sent to the cold pool, which is secured by a multi-signature contract. The hot pool will be utilized for withdrawals and payments towards liquidity providers, where all the deposits from traders will be directed.
+
+When a user opens a trade, they must first provide a sufficient amount of capital to the pool that is held in a smart contract, and the protocol will be secured by the weekly distribution of tokens that are minted. The positions are synthetic in the sense that they will only be taken from the pool once a trade is closed.
+
+When a trade is closed, an interest fee of 5% will be charged to the trader, with the excess funds being distributed back to the pool.
+
+Smart contracts and on-chain oracles will maintain the protocol to ensure that everything is working properly, all the while negating the effects of potentially bad actors who are attracted to such an ecosystem. After all, security is of the highest priority of the team, and it will continue to be of utmost importance throughout development.
